@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hedra Lab — Open Social Media Datasets, Remote MCP Server &amp; Publishing Specs</title>
+  <meta name="description" content="Official open developer hub by Hedra Lab (Hedra Up): CC BY 4.0 social media video/image specs datasets, WhatsApp Business API pricing CSV, Remote MCP Server (api.hedraup.com/v1/mcp), n8n node, and TypeScript SDK." />
+  <link rel="canonical" href="https://hedralab.github.io/" />
+  <style>
+    :root { color-scheme: light; --bg: #ffffff; --fg: #0f172a; --muted: #475569; --accent: #0a5cff; --border: #e2e8f0; --card: #f8fafc; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--fg); line-height: 1.6; }
+    main { max-width: 860px; margin: 0 auto; padding: 48px 20px 72px; }
+    h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 12px; letter-spacing: -0.02em; }
+    h2 { font-size: 1.25rem; margin: 36px 0 12px; }
+    p { color: var(--muted); margin: 0 0 16px; }
+    .badge { display: inline-block; padding: 4px 10px; border-radius: 999px; background: #eff6ff; color: var(--accent); font-size: 0.8rem; font-weight: 600; margin-bottom: 12px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin-top: 16px; }
+    .card { border: 1px solid var(--border); background: var(--card); border-radius: 14px; padding: 18px; }
+    .card h3 { margin: 0 0 6px; font-size: 1rem; }
+    .card p { font-size: 0.9rem; margin: 0 0 10px; }
+    a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    a:hover { text-decoration: underline; }
+    ul { padding-left: 20px; color: var(--muted); }
+    li { margin-bottom: 8px; }
+    code { background: #eef2ff; padding: 2px 6px; border-radius: 6px; font-size: 0.88em; color: #1e293b; }
+    footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); font-size: 0.88rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">Hedra Lab · Open Developer &amp; Dataset Hub</span>
+    <h1>Hedra Up — Open Social Media Datasets, Remote MCP Server &amp; SDKs</h1>
+    <p>
+      Official open-source &amp; machine-readable reference portal maintained by <strong>Hedra Lab</strong>, creators of
+      <a href="https://hedraup.com/en">Hedra Up</a> — a multi-platform social media scheduling, lossless original-quality video publishing,
+      and omnichannel AI customer care platform across 19 social, messaging, and commerce networks.
+    </p>
+
+    <h2>1. Open Machine-Readable Datasets (CC BY 4.0)</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>19-Platform Media &amp; Video Specs</h3>
+        <p>Verified resolution, bitrate, aspect ratio, duration, and file-size limits across TikTok, YouTube Shorts, LinkedIn, Instagram, Facebook, Zalo OA, LINE OA, and more.</p>
+        <p>
+          <a href="https://hedraup.com/en/cong-cu/bang-thong-so-video-anh-19-mang-xa-hoi">Interactive Table</a> ·
+          <a href="https://hedraup.com/api/public/datasets/platform-media-specs?format=csv">CSV</a> ·
+          <a href="https://hedraup.com/api/public/datasets/platform-media-specs?format=json">JSON</a>
+        </p>
+      </div>
+      <div class="card">
+        <h3>WhatsApp Business API Pricing</h3>
+        <p>Structured Meta Cloud API per-template rate card and interactive cost estimator for marketing, utility, and authentication messages.</p>
+        <p>
+          <a href="https://hedraup.com/en/cong-cu/tinh-chi-phi-whatsapp-business-api">Cost Calculator</a> ·
+          <a href="https://hedraup.com/api/public/datasets/whatsapp-api-pricing?format=csv">CSV</a> ·
+          <a href="https://hedraup.com/api/public/datasets/whatsapp-api-pricing?format=json">JSON</a>
+        </p>
+      </div>
+    </div>
+
+    <h2>2. Browser-Only Free Tools (0% Upload)</h2>
+    <ul>
+      <li><a href="https://hedraup.com/en/cong-cu/kiem-tra-chat-luong-video-truoc-khi-dang">Local Video Bitrate &amp; Compression Checker</a> — inspect MP4/MOV resolution, aspect ratio, and bitrate locally before uploading.</li>
+      <li><a href="https://hedraup.com/en/cong-cu/kiem-tra-tu-khoa-vi-pham-chinh-sach">Social &amp; Commerce Policy Keyword Scanner</a> — deterministic VI/EN policy checker for TikTok Shop, Facebook, and Shopee captions.</li>
+      <li><a href="https://hedraup.com/en/cong-cu/tao-link-zalo-nut-chat-da-kenh">Lightweight Omnichannel Chat Dock &amp; Zalo Link Builder</a> — zero-script &lt;2 KB HTML+CSS embeddable chat dock.</li>
+      <li><a href="https://hedraup.com/en/tu-dong-tra-loi-binh-luan-tin-nhan-ai">Interactive AI Comment &amp; Private Reply Simulator</a> — test two-stage AI comment care without signing in.</li>
+    </ul>
+
+    <h2>3. Remote MCP Server, REST API v1 &amp; Open Packages</h2>
+    <ul>
+      <li><strong>Remote Streamable HTTP MCP:</strong> <code>https://api.hedraup.com/v1/mcp</code> (<a href="https://hedraup.com/en/docs/tich-hop-api">REST API v1 &amp; MCP Docs</a>)</li>
+      <li><strong>npm Packages:</strong> <a href="https://www.npmjs.com/package/@hedralab/mcp-server">@hedralab/mcp-server</a> · <a href="https://www.npmjs.com/package/n8n-nodes-hedraup">n8n-nodes-hedraup</a> · <a href="https://www.npmjs.com/package/@hedralab/sdk">@hedralab/sdk</a></li>
+      <li><strong>Machine-Readable Knowledge:</strong> <a href="https://hedraup.com/llms.txt">llms.txt</a> · <a href="https://hedraup.com/llms-full.txt">llms-full.txt</a> · <a href="https://hedraup.com/en/pricing">Pricing</a> · <a href="https://hedraup.com/vi">Phiên bản Tiếng Việt</a></li>
+    </ul>
+
+    <footer>
+      Maintained by <a href="https://github.com/hedralab">Hedra Lab</a> · Product: <a href="https://hedraup.com/en">https://hedraup.com</a>
+    </footer>
+  </main>
+</body>
+</html>
